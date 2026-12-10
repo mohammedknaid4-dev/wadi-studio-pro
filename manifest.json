@@ -1,0 +1,8 @@
+{
+  "manifest_version": 3,
+  "id": "wadi-studio-pro",
+  "name": "Wadi Studio Pro",
+  "version": "1.0.0",
+  "description": "استوديو وادي العين - مولد فيديوهات احترافية متحركة مع الصوت والمونتاج التلقائي بضغطة واحدة.",
+  "icon": "icon.svg"
+}
