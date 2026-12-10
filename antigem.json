@@ -1,0 +1,13 @@
+{
+  "name": "wadi-studio-pro",
+  "version": "1.0.0",
+  "description": "استوديو وادي العين - مولد فيديوهات احترافية متحركة مع الصوت",
+  "author": "mohammedknaid4-dev",
+  "commands": [
+    {
+      "name": "generate-video",
+      "description": "توليد فيديو وادي العين مع الصوت",
+      "script": "python run.py"
+    }
+  ]
+}
